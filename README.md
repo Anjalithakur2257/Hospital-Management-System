@@ -29,33 +29,40 @@ src/main/java
 - service
 
 ## Database Configuration
-http://spring.datasource.url=jdbc:mysql://localhost:3306/hospital_db
-http://spring.datasource.username=root
-http://spring.datasource.password=your_password
-http://spring.jpa.hibernate.ddl-auto=update
-http://spring.jpa.show-sql=true
+spring.datasource.url=jdbc:mysql://localhost:3306/hospital_db
+spring.datasource.username=root
+spring.datasource.password=your_password
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
 
 ## API Endpoints
-Patient APIs
-- POST /api/patients
-- GET /api/patients
-- GET /api/patients/{id}
-- PUT /api/patients/{id}
-- DELETE /api/patients/{id}
 
-Doctor APIs
-- POST /api/doctors
-- GET /api/doctors
-- GET /api/doctors/{id}
-- PUT /api/doctors/{id}
-- DELETE /api/doctors/{id}
+### Patient APIs
+| Method | Endpoint | Description |
+|---|---|---|
+| POST | /api/patients | Add new patient |
+| GET | /api/patients | Get all patients |
+| GET | /api/patients/{id} | Get patient by id |
+| PUT | /api/patients/{id} | Update patient |
+| DELETE | /api/patients/{id} | Delete patient |
 
-Appointment APIs
-- POST /api/appointments
-- GET /api/appointments
-- GET /api/appointments/{id}
-- PUT /api/appointments/{id}
-- DELETE /api/appointments/{id}
+### Doctor APIs
+| Method | Endpoint | Description |
+|---|---|---|
+| POST | /api/doctors | Add new doctor |
+| GET | /api/doctors | Get all doctors |
+| GET | /api/doctors/{id} | Get doctor by id |
+| PUT | /api/doctors/{id} | Update doctor |
+| DELETE | /api/doctors/{id} | Delete doctor |
+
+### Appointment APIs
+| Method | Endpoint | Description |
+|---|---|---|
+| POST | /api/appointments | Book appointment |
+| GET | /api/appointments | Get all appointments |
+| GET | /api/appointments/{id} | Get appointment by id |
+| PUT | /api/appointments/{id} | Update appointment |
+| DELETE | /api/appointments/{id} | Delete appointment |
 
 ## Testing with Postman
 All APIs were tested using Postman for GET, POST, PUT and DELETE requests.
@@ -63,8 +70,8 @@ All APIs were tested using Postman for GET, POST, PUT and DELETE requests.
 ## How to Run
 1. Clone this repository
 2. Create MySQL database hospital_db
-3. Update http://application.properties
-4. Run http://HospitalManagementSystemApplication.java
+3. Update application.properties
+4. Run HospitalManagementSystemApplication.java
 
 ## Author
 Anjali Thakur
